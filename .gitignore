@@ -1,0 +1,7 @@
+data/
+logs/
+__pycache__/
+*.keras
+.venv/
+.DS_Store
+*.pyc
